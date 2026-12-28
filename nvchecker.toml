@@ -21,31 +21,31 @@ cmd = '''curl -qs https://sourceforge.net/projects/crunch-wordlist/files/ | grep
 [drand]
 source = "github"
 github = "drand/drand"
-use_latest_release = true
+use_max_tag = true
 prefix = "v"
 
 [drand-client]
 source = "github"
 github = "drand/go-clients"
-use_latest_tag = true
+use_max_tag = true
 prefix = "v"
 
 [drand-http-relay]
 source = "github"
 github = "drand/http-relay"
-use_latest_tag = true
+use_max_tag = true
 prefix = "v"
 
 [entropy-assessment]
 source = "github"
 github = "usnistgov/SP800-90B_EntropyAssessment"
-use_latest_release = true
+use_max_tag = true
 prefix = "v"
 
 [go-sqlcmd]
 source = "github"
 github = "microsoft/go-sqlcmd"
-use_latest_release = true
+use_max_tag = true
 prefix = "v"
 
 [google-earth-pro]
@@ -55,36 +55,36 @@ cmd = '''curl -sL https://dl.google.com/linux/earth/deb/dists/stable/main/binary
 [huestacean]
 source = "github"
 github = "BradyBrenot/huestacean"
-use_latest_release = true
+use_max_tag = true
 prefix = "v"
 
 [intel-ipsec-mb]
 source = "github"
 github = "intel/intel-ipsec-mb"
-use_latest_release = true
+use_max_tag = true
 prefix = "v"
 
 [jk2mv]
 source = "github"
 github = "mvdevs/jk2mv"
-use_latest_release = true
+use_max_tag = true
 
 [jupyter-octave_kernel]
 source = "github"
 github = "Calysto/octave_kernel"
-use_latest_release = true
+use_max_tag = true
 prefix = "v"
 
 [kaobook]
 source = "github"
 github = "fmarotta/kaobook"
-use_latest_release = true
+use_max_tag = true
 
 [kwin-scripts-mudeer]
 source = "github"
 github = "darkstego/Mudeer"
 prefix = "v"
-use_latest_release = true
+use_max_tag = true
 
 [lenovo-wwan-unlock]
 source = "github"
@@ -102,7 +102,7 @@ include_regex = ".*-dev"
 [liboqs]
 source = "github"
 github = "open-quantum-safe/liboqs"
-use_latest_release = true
+use_max_tag = true
 
 [libqmi-dev]
 source = "gitlab"
@@ -114,7 +114,8 @@ include_regex = ".*-dev"
 [linux-enable-ir-emitter]
 source = "github"
 github = "EmixamPP/linux-enable-ir-emitter"
-use_latest_release = true
+use_max_tag = true
+exclude_regex = ".*-beta"
 
 [modemmanager-dev]
 source = "gitlab"
@@ -131,7 +132,7 @@ cmd = "curl -s https://csrc.nist.gov/Projects/Random-Bit-Generation/Documentatio
 source = "github"
 github = "open-quantum-safe/oqs-provider"
 prefix = "v"
-use_latest_release = true
+use_max_tag = true
 
 [owncloud-client-6]
 source = "regex"
@@ -139,9 +140,9 @@ url = "https://download.owncloud.com/desktop/ownCloud/stable/"
 regex = '\./([\d.]+)/'
 include_regex = '6.*'
 
-[pdf-compress]
-source = "cmd"
-cmd = "curl -s https://www.timedicer.co.uk/programs/help/pdf-compress.sh.php | grep '<h1>' | cut -d ' ' -f 2 | cut -c2-"
+#[pdf-compress]
+#source = "cmd"
+#cmd = "curl -s https://www.timedicer.co.uk/programs/help/pdf-compress.sh.php | grep '<h1>' | cut -d ' ' -f 2 | cut -c2-"
 #cmd = "curl -s https://www.timedicer.co.uk/programs/help/pdf-compress.sh.php | awk '/<h2><a name=\"Changelog\">/,/<\\/p>/{gsub(/<[^>]*>/, \"\"); if (NF) print $0}' | grep Changelog -A 1 | tail -n 1 | cut -d ' ' -f 1"
 
 [plasma6-applets-fokus]
@@ -153,47 +154,52 @@ prefix = "v"
 [plasma6-applets-netspeed]
 source = "github"
 github = "dfaust/plasma-applet-netspeed-widget"
-use_latest_tag = true
+use_max_tag = true
 prefix = "v"
 
 [plasma6-applets-resources-monitor]
 source = "github"
 github = "orblazer/plasma-applet-resources-monitor"
-use_latest_release = true
+use_max_release = true
 include_prereleases = true
 prefix = "v"
 
 [python-arraylias]
 source = "github"
 github = "qiskit-community/arraylias"
-use_latest_release = true
+use_max_tag = true
 
 [python-asteval]
 source = "github"
 github = "lmfit/asteval"
-use_latest_release = true
+use_max_tag = true
 
 [python-cirq]
 source = "github"
 github = "quantumlib/Cirq"
-use_latest_release = true
+use_max_tag = true
 prefix = "v"
+
+[python-coheriq]
+source = "github"
+github = "Qiskit/coheriq"
+use_max_tag = true
 
 [python-comparxiv]
 source = "github"
 github = "temken/comparxiv"
-use_latest_release = true
+use_max_tag = true
 prefix = "v"
 
 [python-constraint]
 source = "github"
 github = "python-constraint/python-constraint"
-use_latest_release = true
+use_max_tag = true
 
 [python-cotengra]
 source = "github"
 github = "jcmgray/cotengra"
-use_latest_release = true
+use_max_tag = true
 prefix = "v"
 
 [python-dlx]
@@ -207,28 +213,28 @@ pypi = "docplex"
 [python-duet]
 source = "github"
 github = "google/duet"
-use_latest_tag = true
+use_max_tag = true
 prefix = "v"
 
 [python-dwdweather2]
 source = "github"
 github = "panodata/dwdweather2"
-use_latest_tag = true
+use_max_tag = true
 
 [python-eccodes]
 source = "github"
 github = "ecmwf/eccodes-python"
-use_latest_tag = true
+use_max_tag = true
 
 [python-fastdtw]
 source = "github"
 github = "slaypni/fastdtw"
-use_latest_tag = true
+use_max_tag = true
 
 [python-fastexcel]
 source = "github"
 github = "ToucanToco/fastexcel"
-use_latest_tag = true
+use_max_tag = true
 prefix = "v"
 
 [python-ffsim]
@@ -240,13 +246,13 @@ prefix = "v"
 [python-findlibs]
 source = "github"
 github = "ecmwf/findlibs"
-use_latest_tag = true
+use_max_tag = true
 prefix = "v"
 
 [python-flippernested]
 source = "github"
 github = "AloneLiberty/FlipperNestedRecovery"
-use_latest_release = true
+use_max_tag = true
 prefix = "v"
 
 [python-futurist]
@@ -258,36 +264,36 @@ exclude_regex = "eol|eom"
 [python-galois]
 source = "github"
 github = "mhostetter/galois"
-use_latest_tag = true
+use_max_tag = true
 prefix = "v"
 
 [python-ibm-platform-services]
 source = "github"
 github = "IBM/platform-services-python-sdk"
-use_latest_release = true
+use_max_tag = true
 prefix = "v"
 
 [python-ibm-quantum-schemas]
 source = "github"
 github = "Qiskit/ibm-quantum-schemas"
-use_latest_release = true
+use_max_tag = true
 
 [python-influxdb-client]
 source = "github"
 github = "influxdata/influxdb-client-python"
-use_latest_tag = true
+use_max_tag = true
 prefix = "v"
 
 [python-json_repair]
 source = "github"
 github = "mangiucugna/json_repair"
-use_latest_tag = true
+use_max_tag = true
 prefix = "v"
 
 [python-liboqs]
 source = "github"
 github = "open-quantum-safe/liboqs-python"
-use_latest_release = true
+use_max_tag = true
 
 [python-marshmallow-polyfield]
 source = "pypi"
@@ -304,13 +310,13 @@ pypi = "multitasking"
 [python-nasdaq-data-link]
 source = "github"
 github = "Nasdaq/data-link-python"
-use_latest_tag = true
+use_max_tag = true
 
 [python-openqasm3]
 source = "github"
 github = "openqasm/openqasm"
-use_latest_tag = true
-include_regex = "ast-py"
+use_max_tag = true
+include_regex = "ast-py.*"
 prefix = "ast-py/v"
 
 [python-pauli-prop]
@@ -321,23 +327,23 @@ use_max_tag = true
 [python-pdbufr]
 source = "github"
 github = "ecmwf/pdbufr"
-use_latest_tag = true
+use_max_tag = true
 
 [python-projectq]
 source = "github"
 github = "ProjectQ-Framework/ProjectQ"
-use_latest_release = true
+use_max_tag = true
 prefix = "v"
 
 [python-pyasn1-alt-modules]
 source = "github"
 github = "russhousley/pyasn1-alt-modules"
-use_latest_release = true
+use_max_tag = true
 
 [python-pybufrkit]
 source = "github"
 github = "ywangd/pybufrkit"
-use_latest_tag = true
+use_max_tag = true
 prefix = "v"
 
 [python-pydes]
@@ -351,13 +357,13 @@ cmd = "curl -s https://cryptalabs.com/support/docs/pyqcc/ | grep '<title>' | cut
 [python-pyzx]
 source = "github"
 github = "zxcalc/pyzx"
-use_latest_tag = true
+use_max_tag = true
 prefix = "v"
 
 [python-qiskit]
 source = "github"
 github = "Qiskit/qiskit"
-use_latest_release = true
+use_max_tag = true
 
 [python-qiskit-addon-aqc-tensor]
 source = "github"
@@ -367,17 +373,17 @@ use_max_tag = true
 [python-qiskit-addon-cutting]
 source = "github"
 github = "Qiskit/qiskit-addon-cutting"
-use_latest_tag = true
+use_max_tag = true
 
 [python-qiskit-addon-mpf]
 source = "github"
 github = "Qiskit/qiskit-addon-mpf"
-use_latest_release = true
+use_max_tag = true
 
 [python-qiskit-addon-obp]
 source = "github"
 github = "Qiskit/qiskit-addon-obp"
-use_latest_tag = true
+use_max_tag = true
 
 [python-qiskit-addon-opt-mapper]
 source = "github"
@@ -392,7 +398,7 @@ use_max_tag = true
 [python-qiskit-addon-utils]
 source = "github"
 github = "Qiskit/qiskit-addon-utils"
-use_latest_tag = true
+use_max_tag = true
 
 [python-qiskit-addon-sqd]
 source = "github"
@@ -402,22 +408,22 @@ use_max_tag = true
 [python-qiskit-aer]
 source = "github"
 github = "Qiskit/qiskit-aer"
-use_latest_release = true
+use_max_tag = true
 
 [python-qiskit-algorithms]
 source = "github"
 github = "qiskit-community/qiskit-algorithms"
-use_latest_release = true
+use_max_tag = true
 
 [python-qiskit-dynamics]
 source = "github"
 github = "qiskit-community/qiskit-dynamics"
-use_latest_release = true
+use_max_tag = true
 
 [python-qiskit-experiments]
 source = "github"
 github = "qiskit-community/qiskit-experiments"
-use_latest_release = true
+use_max_tag = true
 
 [python-qiskit-fermions]
 source = "github"
@@ -427,12 +433,12 @@ use_max_tag = true
 [python-qiskit-finance]
 source = "github"
 github = "qiskit-community/qiskit-finance"
-use_latest_release = true
+use_max_tag = true
 
 [python-qiskit-gym]
 source = "github"
 github = "AI4quantum/qiskit-gym"
-use_latest_tag = true
+use_max_tag = true
 
 [python-qiskit-ibm-experiment]
 source = "github"
@@ -442,32 +448,32 @@ use_max_tag = true
 [python-qiskit-ibm-runtime]
 source = "github"
 github = "Qiskit/qiskit-ibm-runtime"
-use_latest_release = true
+use_max_tag = true
 
 [python-qiskit-ibm-transpiler]
 source = "github"
 github = "Qiskit/qiskit-ibm-transpiler"
-use_latest_tag = true
+use_max_tag = true
 
 [python-qiskit-machine-learning]
 source = "github"
 github = "qiskit-community/qiskit-machine-learning"
-use_latest_release = true
+use_max_tag = true
 
 [python-qiskit-mitigation]
 source = "github"
 github = "Qiskit/qiskit-mitigation"
-use_latest_tag = true
+use_max_tag = true
 
 [python-qiskit-nature]
 source = "github"
 github = "qiskit-community/qiskit-nature"
-use_latest_release = true
+use_max_tag = true
 
 [python-qiskit-optimization]
 source = "github"
 github = "qiskit-community/qiskit-optimization"
-use_latest_release = true
+use_max_tag = true
 
 [python-qiskit-paulice]
 source = "github"
@@ -477,58 +483,58 @@ use_max_tag = true
 [python-qiskit-qasm3-import]
 source = "github"
 github = "Qiskit/qiskit-qasm3-import"
-use_latest_tag = true
+use_max_tag = true
 prefix = "v"
 
 [python-quantities]
 source = "github"
 github = "python-quantities/python-quantities"
-use_latest_tag = true
+use_max_tag = true
 prefix = "v"
 
 [python-quimb]
 source = "github"
 github = "jcmgray/quimb"
-use_latest_release = true
+use_max_tag = true
 prefix = "v"
 
 [python-rustworkx]
 source = "github"
 github = "Qiskit/rustworkx"
-use_latest_release = true
+use_max_tag = true
 
 [python-samplomatic]
 source = "github"
 github = "Qiskit/samplomatic"
-use_latest_release = true
+use_max_tag = true
 
 [python-scipy-doctest]
 source = "github"
 github = "scipy/scipy_doctest"
-use_latest_tag = true
+use_max_tag = true
 prefix = "v"
 
 [python-stanio]
 source = "github"
 github = "WardBrian/stanio"
-use_latest_release = true
+use_max_tag = true
 prefix = "v"
 
 [python-typedunits]
 source = "github"
 github = "quantumlib/TypedUnits"
-use_latest_tag = true
+use_max_tag = true
 prefix = "v"
 
 [python-twisterl]
 source = "github"
 github = "AI4quantum/twisteRL"
-use_latest_tag = true
+use_max_tag = true
 
 [python-yfinance]
 source = "github"
 github = "ranaroussi/yfinance"
-use_latest_release = true
+use_max_tag = true
 
 [qcc]
 source = "cmd"
@@ -537,13 +543,13 @@ cmd = "ver=$(curl -Lsqo - https://cryptalabs.com/support/releases/Drivers/Cicada
 [scute]
 source = "github"
 github = "gpg/scute"
-use_latest_tag = true
+use_max_tag = true
 prefix = "scute-"
 
 [slack-export-viewer]
 source = "github"
 github = "hfaran/slack-export-viewer"
-use_latest_release = true
+use_max_tag = true
 
 [slackdump]
 source = "github"
@@ -555,24 +561,24 @@ prefix = "v"
 [spectre-meltdown-checker]
 source = "github"
 github = "speed47/spectre-meltdown-checker"
-use_latest_release = true
+use_max_tag = true
 prefix = "v"
 
 [sts]
 source = "github"
 github = "arcetri/sts"
-use_latest_tag = true
+use_max_tag = true
 
 [terrapin-scanner]
 source = "github"
 github = "RUB-NDS/Terrapin-Scanner"
 prefix = "v"
-use_latest_release = true
+use_max_tag = true
 
 [thorium]
 source = "github"
 github = "cisagov/thorium"
-use_latest_tag = true
+use_max_tag = true
 
 [wireshark-oqs]
 source = "gitlab"
@@ -583,5 +589,5 @@ use_max_tag = true
 [zgrab2]
 source = "github"
 github = "zmap/zgrab2"
-use_latest_tag = true
+use_max_tag = true
 prefix = "v"
