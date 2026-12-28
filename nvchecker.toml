@@ -400,11 +400,6 @@ source = "github"
 github = "Qiskit/qiskit-addon-utils"
 use_max_tag = true
 
-[python-qiskit-addon-sqd]
-source = "github"
-github = "Qiskit/qiskit-addon-sqd"
-use_max_tag = true
-
 [python-qiskit-aer]
 source = "github"
 github = "Qiskit/qiskit-aer"
@@ -485,6 +480,11 @@ source = "github"
 github = "Qiskit/qiskit-qasm3-import"
 use_max_tag = true
 prefix = "v"
+
+[python-qiskit-sqd]
+source = "github"
+github = "Qiskit/qiskit-sqd"
+use_max_tag = true
 
 [python-quantities]
 source = "github"
